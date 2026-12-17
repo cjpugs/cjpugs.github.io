@@ -1,0 +1,41 @@
+/* Where is this used?
+*
+* "Welcome" box at the front and center of the home page
+*
+*/
+
+@import url("palette.css");
+
+:root{
+    
+}
+
+div.welcome-container{
+    width: 35vw;
+    background-color: var(--prim_shadow);
+
+    border-style:solid;
+    border-radius:25px;
+    border-color:var(--acc_1);
+    border-width:5px;
+
+    padding:20px;
+    margin-top: 40px;
+    margin-left:auto;
+    margin-right:auto;
+
+}
+
+div.welcome-text{
+    color: var(--acc_1);
+    font-size:40px;
+    margin-top:5px;
+    margin-bottom:10px
+}
+
+div.intro-text{
+    color: var(--acc_1);
+    font-size:18px;
+    line-height: 1.2;
+    margin-bottom:10px
+}

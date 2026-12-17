@@ -1,0 +1,386 @@
+/* Where is this used?
+*
+* Used for all content on individual project pages
+* Can include page-specific stuff, but those use abbrievations (i.e. "pop-pipeline")
+*
+*/
+
+@import url("palette.css");
+
+
+@import url('https://fonts.googleapis.com/css2?family=Marmelad&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan&display=swap');
+
+:root{
+}
+
+div.project-body-container{
+    width: 60vw;
+    background-color: var(--prim_highlight);
+
+    margin-left:auto;
+    margin-right:auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    border-radius: 20px;
+    border-width:7px;
+    border-color: var(--prim_shadow);
+    border-style:solid;
+    padding: 10px;
+}
+
+div.project-name-container{
+    font-size: 50px;
+    margin: 10px;
+}
+
+
+div.project-media-container{
+    margin:auto;
+}
+
+.project-media{
+    aspect-ratio:16/9;
+    width:70%;
+
+    border-radius:10px;
+    border-color:var(--prim_shadow);
+    border-width:7px;
+    border-style:solid;
+}
+
+div.project-media-text{
+    width:70%;
+
+    margin-left:auto;
+    margin-right:auto;
+
+    margin-top:10px;
+
+    text-align:left;
+    color: var(--acc_2);
+    font-size:30px;
+}
+
+div.project-media-caption{
+    width:40%;
+    background-color: var(--prim_shadow);
+    margin-left:auto;
+    margin-right:auto;
+
+    margin-top: 10px;
+
+    text-align:center;
+    color: var(--acc_2);
+    font-size:20px;
+
+    border-radius:10px;
+    border-color:var(--prim_shadow);
+    border-width:7px;
+    border-style:solid;
+}
+
+div.project-overview-container{
+    background-color: var(--prim_midtone);
+    width: 80%;
+    border-radius: 10px;
+
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    display:grid;
+    grid-template-columns: 60% 40%;
+    padding: 10px;
+
+}
+
+div.overview-info-container{
+    padding:5px;
+    text-align: left;
+    color: var(--acc_1);
+    font-size:18px;
+}
+
+div.overview-tag{
+    color:var(--acc_2);
+    font-size:20px;
+}
+
+
+
+div.project-links-container{
+    margin-left: auto;
+    margin-right: auto;
+    margin-top:20px;
+    margin-bottom: 20px;
+
+    display:flex;
+    justify-content:space-evenly;
+    flex-wrap:wrap;
+    width:80%;
+
+    align-items:center;
+    color: var(--acc_1);
+
+}
+
+a.link-container{
+    text-decoration: none;
+    width:30%;
+}
+
+div.project-link{
+    width:fit-content;
+    padding:10px;
+
+    background-color: var(--prim_midtone);
+    color: var(--acc_1);
+    font-size: 18px;
+    
+    border-radius: 20px;
+    border-width: 5px;
+    border-color: var(--acc_1);
+    border-style:solid;
+
+
+    transform: scale(1) translateZ(0);
+    transition-property:transform color border-color;
+    transition-duration:0.2s;
+    will-change:transform color border-color;
+}
+
+div.project-link:hover{
+    transform: scale(1.02) translateZ(0);
+    color: var(--acc_2);
+    border-color: var(--acc_2);
+}
+
+
+div.project-info-container{
+    width: 80%;
+    margin-left:auto;
+    margin-right:auto;
+    margin-top:30px;
+    margin-bottom: 30px;
+
+    color: var(--acc_2);
+    font-size: 25px;
+
+    text-align:left;
+}
+
+div.project-info{
+    width: 95%;
+    margin-left:auto;
+    margin-right:auto;
+    margin-top:10px;
+
+    font-size:18px;
+    color: var(--acc_1);
+
+    padding:10px;
+
+    border-radius:15px;
+
+    background-color: var(--prim_midtone);
+
+}
+
+div.project-info-text{
+    font-size:18px;
+    color: var(--acc_1);
+    line-height: 1.5;
+    margin-top:5px;
+    margin-bottom:5px;
+    padding-top:5px;
+    padding-bottom:10px;
+}
+
+ul.project-info-list{
+    margin-top:0px;
+    margin-bottom:0px;
+
+    list-style-type:disc;
+    list-style-position: outside;
+}
+
+ul.project-info-list > li{
+    margin-top:5px;
+    margin-bottom:5px;
+}
+
+
+
+div.song-container{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+    margin: 10px;
+}
+
+audio.song-player{
+    border-radius: 200px;
+    border-width: 5px;
+    border-color: var(--prim_shadow);
+    border-style:solid;
+
+    margin: 10px;
+}
+
+
+/* Plates of Power specific */
+img.pop-pipeline{
+    display:block;
+    width:70%;
+    margin-top: 10px;
+    margin-bottom:10px;
+    margin-left:auto;
+    margin-right:auto;
+    aspect-ratio: 96/54;
+
+    border-radius:15px;
+    border-width:5px;
+    border-color:var(--prim_shadow);
+    border-style: solid;
+}
+
+/* Leaves of Fate specific */
+img.lof-pipeline{
+    display:block;
+    width:95%;
+    margin-top: 10px;
+    margin-bottom:10px;
+    margin-left:auto;
+    margin-right:auto;
+    aspect-ratio: 195/62;
+
+    border-radius:15px;
+    border-width:5px;
+    border-color:var(--prim_shadow);
+    border-style: solid;
+}
+
+img.shinai-audio{
+    width:70%;
+    margin-top: 20px;
+
+    border-radius:10px;
+    border-color:var(--prim_shadow);
+    border-width:7px;
+    border-style:solid;
+}
+
+
+div.view-more-container{
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 40px;
+
+    display:flex;
+    justify-content: center;
+
+    
+}
+
+a.view-more-link{
+    color:var(--acc_1);
+    text-decoration:none;
+
+    font-size:30px;
+
+    transform: scale(1) translateZ(0);
+    transition-property:transform color border-color;
+    transition-duration:0.2s;
+    will-change:transform color border-color;
+
+    padding: 10px;
+    margin: 0px 20px;
+
+    background-color: var(--prim_shadow);
+    border-radius: 15px;
+    border-width:4px;
+    border-color: var(--acc_1);
+    border-style:solid;
+}
+
+a.view-more-link:hover{
+    transform:scale(1.02) translateZ(0);
+    color: var(--acc_2);
+    border-color: var(--acc_2);
+}
+
+
+/* ======================================= */
+/* Back button */
+
+a.back-button-container{
+    width:45px;
+    aspect-ratio: 1/1;
+    margin:10px;
+    background-color: var(--prim_midtone);
+    
+    border-radius: 15px;
+    border-color: var(--acc_1);
+    border-width:4px;
+    border-style: solid;
+
+    transform: scale(1) translateZ(0);
+    transition-property: transform border-color;
+    transition-duration:0.2s;
+
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+a.back-button-container:hover{
+    transform: scale(1.02) translateZ(0);
+    border-color:var(--acc_2);
+}
+
+a.back-button-container:hover .back-button-image-top{
+    opacity:1;
+}
+
+a.back-button-container:hover .back-button-image-bot{
+    opacity:0;
+}
+
+
+div.back-button-image-container{
+    width: 30px;
+    position:relative;
+    aspect-ratio: 1/1;
+}
+
+div.back-button-image-container img{
+    width:100%;
+    height:100%;
+    rotate:180deg;
+}
+
+img.back-button-image-top{
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+
+    transition-property: opacity;
+    transition-duration: 0.01s;
+}
+
+img.back-button-image-bot{
+    transition-property:opacity;
+    transition-duration:0.01s;
+
+    opacity: 1;
+}
+
+div.project-header-container{
+    display:grid;
+    grid-template-columns: 15% 70% 15%;
+}

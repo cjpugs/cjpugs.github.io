@@ -1,0 +1,25 @@
+/* COLOR PALETTE
+* split into accent (acc), primary (prim), and a link color
+*
+*
+* acc_1 --> light yellow: #e7e5c6
+* acc_2 --> yellow: #ffe393
+*
+* prim_highlight --> light green: #66876c
+* prim_midtone --> green: #4e6853
+* prim_shadow --> dark green: #3d4e41
+*
+* linkcolor --> blue: #95c7c4
+*/
+
+:root{
+        /*COLOR PALETTE*/
+    --acc_1: #e7e5c6;
+    --acc_2: #ffe393;
+    --prim_highlight: #66876c;
+    --prim_midtone: #4e6853;
+    --prim_shadow: #3d4e41;
+    --linkcolor:#95C7C4;
+    /* -------------------- */
+
+}

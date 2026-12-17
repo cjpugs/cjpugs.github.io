@@ -1,0 +1,62 @@
+/* COLOR PALETTE
+*
+*
+* acc_1 --> light yellow: #F0EBD8
+* acc_2 --> yellow: #D1C289
+*
+* prim_highlight --> light blue: #748CAB
+* prim_midtone --> blue: #3E5C76
+* prim_shadow --> dark blue: #1D2D44
+*
+* linkcolor --> green: #C4D6B0
+
+*/
+
+:root{
+        /*COLOR PALETTE*/
+    --acc_1: #F2E8C3;
+    --acc_2: #EDD67B;
+    --prim_highlight: #748CAB;
+    --prim_midtone: #3E5C76;
+    --prim_shadow: #1D2D44;
+    --linkcolor: #C4D6B0;
+    /* -------------------- */
+
+}
+
+
+/* 
+yellows, oranges, pinks
+--acc_1: #FFA552;
+--acc_2: #5E3147;
+--prim_highlight: #BA5624;
+--prim_midtone: #FCDE9C;
+--prim_shadow: #381D2A;
+--linkcolor: #C4D6B0;
+
+
+
+browns and teals
+##5C533E
+#3F3829
+
+#345B4B
+#70AEA0
+#A7D8C1
+
+
+
+browns and purples
+#3F2F27
+#574038
+#735649
+
+#A4AACC
+#C1CCE6
+
+
+
+dark purples?
+#464056
+#716B99
+#9189B7 */

@@ -1,0 +1,57 @@
+/* Where is this used?
+*
+* Used in the project "Cards" to identify information about each project
+* These are the tags for tools, project type, project role, or publisher
+*
+* Thus: used on any page with "Cards" (Home, Games page, Writing page)
+*/
+
+:root{
+    /*COLOR PALETTE*/
+    --type-background:#ebd0f6;
+    --type-font:#63356d;
+
+    --role-background:#c5dcde;
+    --role-font:#1e54a1;
+
+    --tool-background:#fce79f;
+    --tool-font:#6d4e25;
+
+    --publisher-background:#ffc9ac;
+    --publisher-font:#723809;
+    /* -------------------- */
+}
+
+
+.tag{
+    height:auto;
+    width:fit-content;
+    font-size:15px;
+
+    padding:5px 8px;
+
+    margin:5px;
+
+    border-radius:5px;
+}
+
+.type-tag{
+    background-color:var(--type-background);
+    color:var(--type-font);
+}
+
+.role-tag{
+    background-color:var(--role-background);
+    color:var(--role-font);
+}
+
+.tool-tag{
+    background-color:var(--tool-background);
+    color:var(--tool-font);
+}
+
+.publisher-tag{
+    background-color:var(--publisher-background);
+    color:var(--publisher-font);
+}
+
